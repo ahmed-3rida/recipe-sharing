@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Recipe Sharing - browse, rate and review recipes">
+  <title>Rate a recipe | Recipe Sharing</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="inner">
+      <a class="brand" href="index.html">🍲 Recipe Sharing</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="recipes.html">Recipes</a></li>
+          <li><a href="rate.html">Rate a recipe</a></li>
+          <li><a href="my-reviews.html">My reviews</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Rate this recipe</h1>
+    <p class="meta">Tell us what you think. Your review appears on the recipe page.</p>
+    <div id="message" class="hidden"></div>
+    <form id="rate-form" class="form-box" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name">
+          <span class="error-text"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email">
+          <span class="error-text"></span>
+        </div>
+        <div class="field">
+          <label for="recipe">Recipe</label>
+          <select id="recipe" name="recipe"><option value="">Choose a recipe</option></select>
+          <span class="error-text"></span>
+        </div>
+        <div class="field">
+          <label for="rating">Rating (1 to 5)</label>
+          <select id="rating" name="rating"><option value="">Choose a rating</option><option value="5">5 - Excellent</option><option value="4">4 - Very good</option><option value="3">3 - Good</option><option value="2">2 - Fair</option><option value="1">1 - Poor</option></select>
+          <span class="error-text"></span>
+        </div>
+        <div class="field">
+          <label for="comment">Comment (at least 10 characters)</label>
+          <textarea id="comment" name="comment"></textarea>
+          <span class="error-text"></span>
+        </div>
+      <button type="submit" class="btn">Send review</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 Recipe Sharing · MMD 302 Web Design Course Project</p>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/rate.js"></script>
+</body>
+</html>
